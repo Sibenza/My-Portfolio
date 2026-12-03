@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer__inner">
         <span>
-          © {new Date().getFullYear()} {profile.name}. Built with React.
+          © {new Date().getFullYear()} {profile.name}. All rights reserved.
         </span>
         <a href="#top" className="footer__top">
           Back to top ↑

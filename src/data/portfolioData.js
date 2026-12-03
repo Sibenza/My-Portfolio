@@ -1,96 +1,96 @@
 export const profile = {
-    name: 'Sibenza Munkombwe',
-    initials: 'SM',
-    headline: 'IT Operations, Data Science, Full-Stack Development',
-    tagline: "I don't just write code — I build solutions that solve real problems.",
-    blurb:
-      "Bachelor of Science in Information Systems at The Copperbelt University. " +
-      "I work at the intersection of data and impact — building full-stack applications, designing " +
-      "databases, and turning raw information into decisions people can act on.",
-    location: 'Kitwe, Zambia',
-    // ⚠️ REPLACE these with your real details
-    email: 'sibenzachibbs@gmail.com',
-    phone: '+260 976 501 017',
-    socials: [
-      { label: 'GitHub', url: 'https://github.com/Sibenza/Sibenza' },
-      { label: 'LinkedIn', url: 'https://linkedin.com/in/sibenza-munkombwe-72a300423' },
-    ],
-    roles: [
-      'Full-Stack Developer',
-      'Data & Analytics Enthusiast',
-      'Database Administrator',
-      'Data Scientist',
-      'Problem Solver',
-    ],
-    stats: [
-      { value: '5', label: 'Academic Projects' },
-      { value: '12+', label: 'Technologies' },
-      { value: '4', label: 'Languages Spoken' },
-      { value: '2026', label: 'Graduating' },
-    ],
-  };
-  
-  export const about = {
-    paragraphs: [
-      "My academic journey has given me hands-on experience across full-stack software development, " +
-        "database engineering, data analytics, and systems security. I enjoy the full lifecycle of a " +
-        "system — from analysing a problem, to designing the schema, to shipping an interface that " +
-        "people actually want to use.",
-      "I'm driven by the intersection of data and impact. Whether it's mining sensor telemetry, " +
-        "agricultural weather data, or customer transactions, I'm fascinated by how the right " +
-        "architecture turns raw numbers into intelligence that optimises operations and drives " +
-        "smarter decisions.",
-    ],
-    softSkills: [
-      { title: 'Analytical Thinking', text: 'I break complex problems into manageable components.' },
-      { title: 'Problem Solving', text: 'I don\u2019t just identify issues — I design and ship solutions.' },
-      { title: 'Team Collaboration', text: 'The best results come from diverse minds working together.' },
-      { title: 'Communication', text: 'I translate technical concepts into stakeholder language.' },
-      { title: 'Adaptability', text: 'I thrive on new challenges and emerging technologies.' },
-      { title: 'Attention to Detail', text: 'In code and in life, the details make the difference.' },
-    ],
-    languages: [
-      { name: 'English', level: 'Fluent' },
-      { name: 'Tonga', level: 'Native' },
-      { name: 'Nyanja', level: 'Fluent' },
-      { name: 'Bemba', level: 'Intermediate' },
-    ],
-  };
-  
-  export const skillGroups = [
-    {
-      icon: '⌨️',
-      title: 'Programming',
-      skills: ['Python', 'Java', 'JavaScript', 'PHP', 'HTML5', 'CSS3'],
-    },
-    {
-      icon: '🧩',
-      title: 'Frameworks & Libraries',
-      skills: ['React', 'Bootstrap', 'Responsive Web Design'],
-    },
-    {
-      icon: '🗄️',
-      title: 'Databases',
-      skills: ['MySQL', 'Microsoft SQL Server', 'XAMPP', 'Database Design', 'Query Optimisation'],
-    },
-    {
-      icon: '📊',
-      title: 'Data & Analytics',
-      skills: ['Data Mining', 'Business Analytics', 'Data Visualisation', 'Power BI'],
-    },
-    {
-      icon: '🛠️',
-      title: 'Tools',
-      skills: ['Git', 'Version Control', 'VS Code', 'Microsoft Office Suite'],
-    },
-    {
-      icon: '📐',
-      title: 'Methodologies',
-      skills: ['Agile Development', 'Systems Analysis', 'Quality Assurance', 'Project Management'],
-    },
-  ];
-  
-  export const projects = [
+  name: 'Sibenza Munkombwe',
+  initials: 'SM',
+  headline: 'IT Operations, Data Science, Full-Stack Development',
+  tagline: "I don't just write code, I build solutions that solve real problems.",
+  blurb:
+    "Bachelor of Science in Information Systems graduate from The Copperbelt University. " +
+    "I work at the intersection of data and impact, building full-stack applications, designing " +
+    "databases, and turning raw information into decisions people can act on.",
+  location: 'Kitwe, Zambia',
+  email: 'sibenzachibbs@gmail.com',
+  phone: '+260 976 501 017',
+  socials: [
+    { label: 'GitHub', url: 'https://github.com/Sibenza/Sibenza' },
+    { label: 'LinkedIn', url: 'https://linkedin.com/in/sibenza-munkombwe-72a300423' },
+  ],
+  roles: [
+    'Full-Stack Developer',
+    'Data & Analytics Enthusiast',
+    'Database Administrator',
+    'Data Scientist',
+    'Problem Solver',
+  ],
+  stats: [
+    { value: '5', label: 'Academic Projects' },
+    { value: '12+', label: 'Technologies' },
+    { value: '4', label: 'Languages Spoken' },
+    { value: '2026', label: 'Graduating Class' }, // Updated label
+  ],
+};
+
+export const about = {
+  paragraphs: [
+    "My academic journey has given me hands-on experience across full-stack software development, " +
+      "database engineering, data analytics, and systems security. I enjoy the full lifecycle of a " +
+      "system from analysing a problem, to designing the schema, to shipping an interface that " +
+      "people actually want to use.",
+    "I'm driven by the intersection of data and impact. Whether it's mining sensor telemetry, " +
+      "agricultural weather data, or customer transactions, I'm fascinated by how the right " +
+      "architecture turns raw numbers into intelligence that optimises operations and drives " +
+      "smarter decisions.",
+  ],
+  softSkills: [
+    { title: 'Analytical Thinking', text: 'I break complex problems into manageable components.' },
+    { title: 'Problem Solving', text: 'I don\u2019t just identify issues — I design and ship solutions.' },
+    { title: 'Team Collaboration', text: 'The best results come from diverse minds working together.' },
+    { title: 'Communication', text: 'I translate technical concepts into stakeholder language.' },
+    { title: 'Adaptability', text: 'I thrive on new challenges and emerging technologies.' },
+    { title: 'Attention to Detail', text: 'In code and in life, the details make the difference.' },
+  ],
+  languages: [
+    { name: 'English', level: 'Fluent' },
+    { name: 'Tonga', level: 'Native' },
+    { name: 'Nyanja', level: 'Fluent' },
+    { name: 'Bemba', level: 'Intermediate' },
+  ],
+};
+
+export const skillGroups = [
+  {
+    icon: '⌨️',
+    title: 'Programming',
+    skills: ['Python', 'Java', 'JavaScript', 'PHP', 'HTML5', 'CSS3'],
+  },
+  {
+    icon: '🧩',
+    title: 'Frameworks & Libraries',
+    skills: ['React', 'Bootstrap', 'Responsive Web Design'],
+  },
+  {
+    icon: '🗄️',
+    title: 'Databases',
+    skills: ['MySQL', 'Microsoft SQL Server', 'XAMPP', 'Database Design', 'Query Optimisation'],
+  },
+  {
+    icon: '📊',
+    title: 'Data & Analytics',
+    skills: ['Data Mining', 'Business Analytics', 'Data Visualisation', 'Power BI'],
+  },
+  {
+    icon: '🛠️',
+    title: 'Tools',
+    skills: ['Git', 'Version Control', 'VS Code', 'Microsoft Office Suite'],
+  },
+  {
+    icon: '📐',
+    title: 'Methodologies',
+    skills: ['Agile Development', 'Systems Analysis', 'Quality Assurance', 'Project Management'],
+  },
+];
+
+export const projects = [
+  // ... (Keep all your project data exactly as it is!)
   {
     id: '01',
     slug: 'agricultural-decision-support',
@@ -257,30 +257,71 @@ export const profile = {
     demo: '',
   },
 ];
-  
-  export const education = [
-    {
-      period: 'Completed September 2026 | Awaiting Results',
-      title: 'BSc in Information Systems',
-      org: 'The Copperbelt University',
-      detail: 'Awaiting results.',
-      coursework: [
-        'Systems Analysis & Design',
-        'Object-Oriented Programming',
-        'Database Management Systems',
-        'Data Mining & Business Analytics',
-        'Web & Mobile Technologies',
-        'Information Systems Security',
-        'E-Commerce & ERP Systems',
-        'Project Management',
-        'Research Methods',
-      ],
-    },
-    {
-      period: '2016 — 2020',
-      title: 'Grade 12 School Certificate',
-      org: 'Chipata Day Secondary School, Chipata',
-      detail: '',
-      coursework: [],
-    },
-  ];
+
+export const education = [
+  {
+    period: '2022 — 2025 (Graduated)',
+    title: 'BSc in Information Systems',
+    org: 'The Copperbelt University',
+    detail: 'Clear Pass in all academic years. The degree of Bachelor of Science in Information Systems will be awarded at the next convocation.',
+    coursework: [
+      'IS 400: IS Research Project',
+      'IS 410: Enterprise Architecture',
+      'IS 420: IS Strategy, Management and Acquisition',
+      'IS 442: Social and Ethical Issues',
+      'IS 465: Business Process Re-engineering and Management',
+      'IS 472: Big Data and Cloud Computing',
+      'BS 140: Mathematical Analysis',
+      'BS 120: Financial Accounting',
+      'IS 130: Introduction to Programming and Data Structures',
+      'BIT 250: Object-Oriented Programming',
+      'IS 260: Database Systems',
+      'IS 311: Web Design and Mobile Technologies',
+      'BIT 140: Data Communication and Networks',
+    ],
+    academicHighlights: [
+      'Distinction (A) in IS 315: E-commerce and ERP Systems',
+      'Distinction (A) in IS 420: IS Strategy, Management and Acquisition',
+      'Distinction (A) in IS 465: Business Process Re-engineering and Management',
+      'Meritorious (B+) in BIT 300: Research Methods',
+      'Meritorious (B+) in IS 360: Information Systems Project Management',
+      'Meritorious (B+) in BIT 421: Entrepreneurship'
+    ]
+  },
+  {
+    period: '2016 — 2020',
+    title: 'Grade 12 School Certificate',
+    org: 'Chipata Day Secondary School, Chipata',
+    detail: '',
+    coursework: [],
+    academicHighlights: []
+  },
+];
+
+// Documents section
+export const documents = [
+  {
+    title: 'Curriculum Vitae (CV)',
+    description: 'My full professional CV detailing my skills, education, and projects.',
+    fileUrl: '/documents/Sibenza Munkombwe_CV.pdf', 
+    type: 'PDF Document',
+  },
+  {
+    title: 'Academic Transcript',
+    description: 'Official Copperbelt University transcript (Clear Pass, 2022-2025).',
+    fileUrl: '/documents/Sibenza Transcript CBU.pdf',
+    type: 'PDF Document',
+  },
+  {
+    title: 'Grade 12 Certificate',
+    description: 'Zambia School Certificate (GCE) from Chipata Day Secondary School.',
+    fileUrl: '/documents/G12 Certificate_SibenzaM.pdf',
+    type: 'PDF Document',
+  },
+  {
+    title: 'National Registration Card (NRC)',
+    description: 'Zambia National Registration Card for Sibenza Munkombwe.',
+    fileUrl: '/documents/SIBENZA NRC.pdf',
+    type: 'PDF Document',
+  }
+];
