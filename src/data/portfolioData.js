@@ -265,27 +265,21 @@ export const education = [
     org: 'The Copperbelt University',
     detail: 'Clear Pass in all academic years. The degree of Bachelor of Science in Information Systems will be awarded at the next convocation.',
     coursework: [
-      'IS 400: IS Research Project',
-      'IS 410: Enterprise Architecture',
-      'IS 420: IS Strategy, Management and Acquisition',
-      'IS 442: Social and Ethical Issues',
-      'IS 465: Business Process Re-engineering and Management',
-      'IS 472: Big Data and Cloud Computing',
-      'BS 140: Mathematical Analysis',
-      'BS 120: Financial Accounting',
-      'IS 130: Introduction to Programming and Data Structures',
-      'BIT 250: Object-Oriented Programming',
-      'IS 260: Database Systems',
-      'IS 311: Web Design and Mobile Technologies',
-      'BIT 140: Data Communication and Networks',
+      
+      'Big Data and Cloud Computing',
+      'Financial Accounting',
+      'Object-Oriented Programming',
+      'Database Systems',
+      'Web Design and Mobile Technologies',
+      'Data Communication and Networks',
     ],
     academicHighlights: [
-      'Distinction (A) in IS 315: E-commerce and ERP Systems',
-      'Distinction (A) in IS 420: IS Strategy, Management and Acquisition',
-      'Distinction (A) in IS 465: Business Process Re-engineering and Management',
-      'Meritorious (B+) in BIT 300: Research Methods',
-      'Meritorious (B+) in IS 360: Information Systems Project Management',
-      'Meritorious (B+) in BIT 421: Entrepreneurship'
+      'Distinction (A) in E-commerce and ERP Systems',
+      'Distinction (A) in IS Strategy, Management and Acquisition',
+      'Distinction (A) in IS Business Process Re-engineering and Management',
+      'Meritorious (B+) in Research Methods',
+      'Meritorious (B+) in Information Systems Project Management',
+      'Meritorious (B+) in Entrepreneurship'
     ]
   },
   {
@@ -299,29 +293,3 @@ export const education = [
 ];
 
 // Documents section
-export const documents = [
-  {
-    title: 'Curriculum Vitae (CV)',
-    description: 'My full professional CV detailing my skills, education, and projects.',
-    fileUrl: '/documents/Sibenza Munkombwe_CV.pdf', 
-    type: 'PDF Document',
-  },
-  {
-    title: 'Academic Transcript',
-    description: 'Official Copperbelt University transcript (Clear Pass, 2022-2025).',
-    fileUrl: '/documents/Sibenza Transcript CBU.pdf',
-    type: 'PDF Document',
-  },
-  {
-    title: 'Grade 12 Certificate',
-    description: 'Zambia School Certificate (GCE) from Chipata Day Secondary School.',
-    fileUrl: '/documents/G12 Certificate_SibenzaM.pdf',
-    type: 'PDF Document',
-  },
-  {
-    title: 'National Registration Card (NRC)',
-    description: 'Zambia National Registration Card for Sibenza Munkombwe.',
-    fileUrl: '/documents/SIBENZA NRC.pdf',
-    type: 'PDF Document',
-  }
-];
